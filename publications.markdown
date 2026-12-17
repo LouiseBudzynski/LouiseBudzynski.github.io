@@ -15,9 +15,17 @@ My PhD thesis is available <a href="https://louisebudzynski.github.io/docs/PhDTh
 ### Publications and preprints
 ([google scholar](https://scholar.google.fr/citations?user=QQtOq2EAAAAJ&hl=fr), [arXiv](https://arxiv.org/search/cond-mat?searchtype=author&query=Budzynski,+L))
 
+* Lukas Péron, Louise Budzynski.  
+  **Perfect sampling of Ising spin glasses with bounding chains.**  
+  _arXiv preprint [arXiv:2610.37300](https://doi.org/10.48550/arXiv.2610.37300)_
+
+* Andrea Vincenzo Dell'Abate, Louise Budzynski.  
+  **Bayesian Inference with Structured Signal: Static Replica Symmetry Breaking on the Nishimori Line in the Planted Spin Glass.**  
+  _arXiv preprint [ 	arXiv:2608.02373](https://doi.org/10.48550/arXiv.2608.02373)_
+
 * Maria Chiara Angelini, Louise Budzynski, Federico Ricci-Tersenghi.  
   **Interacting Copies of Random Constraint Satisfaction Problems.**  
-  _arXiv preprint [arXiv:2504.15158](https://arxiv.org/abs/2504.15158)_
+  _Physical Review E 112 (6), 064117 ([PRE](https://doi.org/10.1103/86dj-6w3r)) [arXiv:2504.15158](https://arxiv.org/abs/2504.15158)_
 
 * A Braunstein, L Budzynski, M Mariani, F Ricci-Tersenghi.  
   **Evidence of Replica Symmetry Breaking under the Nishimori conditions in epidemic inference on graphs**  
