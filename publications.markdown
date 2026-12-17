@@ -25,7 +25,7 @@ My PhD thesis is available <a href="https://louisebudzynski.github.io/docs/PhDTh
 
 * Maria Chiara Angelini, Louise Budzynski, Federico Ricci-Tersenghi.  
   **Interacting Copies of Random Constraint Satisfaction Problems.**  
-  _Physical Review E 112 (6), 064117 ([PRE](https://doi.org/10.1103/86dj-6w3r), [arXiv:2504.15158](https://arxiv.org/abs/2504.15158))_
+  _Physical Review E 112 (6), 064117 ([PRE](https://doi.org/10.1103/86dj-6w3r), [arXiv](https://arxiv.org/abs/2504.15158))_
 
 * A Braunstein, L Budzynski, M Mariani, F Ricci-Tersenghi.  
   **Evidence of Replica Symmetry Breaking under the Nishimori conditions in epidemic inference on graphs**  
